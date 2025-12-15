@@ -1,5 +1,5 @@
 <html><head></head><body><h1>Notch Currency Mod - Complete Wiki</h1>
-<p><strong>Version:</strong> 1.0.0<br>
+<p><strong>Version:</strong> 0.2.2<br>
 <strong>Minecraft Version:</strong> 1.20.1<br>
 <strong>Mod Loader:</strong> Fabric<br>
 <strong>Dependencies:</strong> Fabric API, EasyNPC (optional, for shopkeeper NPCs)</p>
