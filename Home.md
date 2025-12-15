@@ -745,18 +745,3 @@ Stock is tracked per-listing. Each listing has 3 item slots that are independent
 Built with:
 - Fabric API
 - EasyNPC (optional dependency)
-
----
-
-## Changelog
-
-### Version 1.0.0
-- Initial release
-- Currency system with physical coins and virtual balance
-- ATM for deposits/withdrawals
-- Player shops with NPC shopkeepers
-- Auction House with categories and bidding
-- Player-to-player trading
-- Balloon crates and Golden Caches
-- Boss loot integration
-- Comprehensive admin tools
