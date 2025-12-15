@@ -6,18 +6,15 @@
 <hr>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#overview">Overview</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#getting-started">Getting Started</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#currency-system">Currency System</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#atm-system">ATM System</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#player-shops">Player Shops</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#auction-house">Auction House</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#player-trading">Player Trading</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#world-events">World Events</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#admin-commands">Admin Commands</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#configuration">Configuration</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#recipes">Recipes</a></li>
-<li><a href="https://claude.ai/chat/1eb6ecb1-9110-4bde-9581-a475162b0c15#troubleshooting">Troubleshooting</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki">Overview</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/1.-Getting-Started">Getting Started</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/2.-Currency-System">Currency System</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/3.-Shops">Shops</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/4.-Auction-House">Auction House</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/5.-Player%E2%80%90to%E2%80%90Player-Trading">Player-to-Player Trading</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/6.-World-Events">World Events</a></li>
+<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/Admin">Admin</a></li>
+
 </ol>
 <hr>
 <h2>Overview</h2>
