@@ -1,174 +1,125 @@
-## Admin Commands
+## Admin
 
-All admin commands require **permission level 2** (op).
+Most admin commands require **permission level 2** (op).
 
-### Currency Administration
-
-| Command | Description |
-|---------|-------------|
-| `/givnotches <amount>` | Give yourself Notch Coins |
-
-### Shop Administration
+### Economy Administration
 
 | Command | Description |
-|---------|-------------|
-| `/shop admin list` | List ALL shops on server |
-| `/shop admin info <id>` | Detailed shop information |
-| `/shop admin delete <id>` | Force delete any shop |
-| `/shop admin transfer <id> <player>` | Transfer shop ownership |
-| `/shop admin cleanup` | Clean up orphaned NPC links |
-| `/shop linknpc <shopId>` | Link looked-at NPC to shop |
+| --- | --- |
+| `/eco give <player> <amount>` | Give a player coins (faucet) |
+| `/eco take <player> <amount>` | Remove coins from a player (sink) |
+| `/eco set <player> <amount>` | Set a player's balance |
+| `/eco stats` | Supply, account count, created/destroyed totals, inflation warning |
+| `/baltop` | Richest players (also available to everyone) |
 
-### Shop Admin Info Shows
+There is also a **Ledger Board** block that shows the top balances in-world.
 
-- Shop name and ID
-- Owner name and UUID
-- Open/closed status
-- Linked NPC status
-- Number of listings
-- Pending balance
-- Total revenue
-- Total transactions
+### NPC Administration
 
----
+| Command | Description |
+| --- | --- |
+| `/npc spawn [preset]` | Spawn a Notch NPC where you stand |
+| `/npc setrole <role> [args]` | Assign an economy role to the looked-at entity |
+| `/npc clearrole` | Remove a role |
+| `/npc info` / `/npc debug` | Inspect the looked-at NPC |
 
-## Configuration
+Admin economy roles (banker, auctioneer, admin shop, etc.) are op-gated; players may set the shop role
+on their own NPCs.
 
-Configuration file: `config/notchcurrency.json`
+### Admin Shops
 
-### Balloon Settings
+| Command | Description |
+| --- | --- |
+| `/adminshop create\|delete\|list <shop>` | Manage admin shops |
+| `/adminshop additem <shop> <buy> <sell> [dynamic]` | Add an item (hold it) |
+| `/adminshop removeitem` / `info` | Edit an admin shop |
+| `/npc setrole adminshop <shop>` | Bind an admin shop to the looked-at NPC |
+
+### World Events
+
+| Command | Description |
+| --- | --- |
+| `/balloon spawn [x y z]` | Spawn a balloon crate |
+| `/balloon setArea <x y z radius>` | Set the spawn area |
+| `/balloon setYRange <min> <max>` | Set altitude range |
+| `/balloon setCount <n>` / `announce on\|off` | Count / announcements |
+| `/cache spawn <radius>` / `spawn_at <x y z>` | Spawn a golden cache |
+| `/cache announce <true\|false>` | Toggle cache announcements |
+
+### Feature Admin
+
+- **Raffle:** `/raffle draw`, `/raffle reset`, `/raffle setprize` (op).
+- **Bounties:** `/bounty admin` opens the setup GUI; create/remove offers and place decrees.
+- **Crates:** `/crate givekey <targets> <n>`.
+
+### Configuration
+
+Config file: `config/notchcurrency.json`. With **ModMenu + Cloth Config** installed, use the in-game
+GUI (**ModMenu → Notch Currency**) — see [Configuration](10.-Configuration) for the full list of
+categories, config keys, and datapack paths.
+
+**Balloon crates**
 
 ```json
 {
   "balloon": {
-    "centerX": 0,
-    "centerY": 80,
-    "centerZ": 0,
-    "radius": 25,
-    "minY": 110,
-    "maxY": 150,
-    "perDay": 3,
-    "announce": true,
-    "windowStart": 1000,
-    "windowEnd": 2000
+    "centerX": 0, "centerY": 80, "centerZ": 0,
+    "radius": 25, "minY": 110, "maxY": 150,
+    "perDay": 3, "announce": true,
+    "windowStart": 1000, "windowEnd": 2000
   }
 }
 ```
 
-| Setting | Description |
-|---------|-------------|
-| `centerX/Y/Z` | Center of spawn area |
-| `radius` | Horizontal spawn radius |
-| `minY/maxY` | Altitude range for spawning |
-| `perDay` | Number of balloons per day |
-| `announce` | Broadcast when balloons spawn |
-| `windowStart/End` | Time of day (ticks) for spawning |
-
-### Golden Cache Settings
+**Golden cache**
 
 ```json
 {
   "cache": {
-    "announce": true,
-    "cooldownMinutes": 60,
-    "currencyStacksMin": 1,
-    "currencyStacksMax": 3,
-    "currencyPerStackMin": 100,
-    "currencyPerStackMax": 250
+    "announce": true, "cooldownMinutes": 60,
+    "currencyStacksMin": 1, "currencyStacksMax": 3,
+    "currencyPerStackMin": 100, "currencyPerStackMax": 250
   }
 }
 ```
 
-### Auction Settings
+**Auction fees**
 
 ```json
 {
   "auctionListingFeeFlat": 0,
-  "auctionSaleTaxPercent": 0
+  "auctionListingFeePercent": 0,
+  "auctionListingFeeMax": 0,
+  "auctionSaleTaxPercent": 0,
+  "auctionSaleTaxMax": 0
 }
 ```
 
-| Setting | Description |
-|---------|-------------|
-| `auctionListingFeeFlat` | Flat fee to create listing |
-| `auctionSaleTaxPercent` | Percentage tax on sales (0-100) |
+### Audit Log & Webhook
 
----
+Every balance change is written to a per-day audit file under `<world>/notchcurrency/ledger/`. An
+optional **Discord webhook** mirrors admin-relevant and large transactions — enable it and paste a
+webhook URL in the config.
 
-## Recipes
+### Recipes
 
-### ATM
-
-```
-┌───┬───┬───┐
-│ I │ I │ I │
-├───┼───┼───┤
-│ I │ E │ I │
-├───┼───┼───┤
-│ I │ G │ I │
-└───┴───┴───┘
-I = Iron Ingot
-E = Emerald  
-G = Gold Block
-```
-
-### Merchant License
+**ATM / Bank**
 
 ```
-┌───┬───┬───┐
-│ P │ P │ P │
-├───┼───┼───┤
-│ P │ E │ P │
-├───┼───┼───┤
-│ P │ G │ P │
-└───┴───┴───┘
-P = Paper
-E = Emerald
-G = Gold Ingot
+I I I
+I E I
+I G I
+
+I = Iron Ingot   E = Emerald   G = Gold Block
 ```
 
-### Shopkeeper Spawn Egg
+Other blocks and items are available in the **Notch Currency** creative tab.
 
-```
-┌───┬───┬───┐
-│   │ I │   │
-├───┼───┼───┤
-│   │ N │   │
-├───┼───┼───┤
-│   │ B │   │
-└───┴───┴───┘
-I = Iron Ingot
-N = Notch Coin
-B = Glass Bottle
-```
+### Troubleshooting
 
----
-
-## Troubleshooting
-
-### Common Issues
-
-#### "My shopkeeper NPC disappeared but my shop still exists"
-
-1. Use `/shop admin list` to find your shop ID
-2. Spawn or find a new EasyNPC
-3. Use `/shop linknpc <shopId>` while looking at the NPC
-4. Shop is now linked to the new NPC
-
-#### "My NPC link broke after server restart"
-
-This was a known bug that has been fixed. If it happens:
-1. Run `/shop admin list` to see affected shops (shows "No NPC")
-2. Re-link NPCs using `/shop linknpc <id>`
-
-#### "Balloons aren't despawning"
-
-Balloons use world time for despawn (5 minutes). If chunks are unloaded, they still despawn correctly when reloaded.
-
-#### "I can't withdraw from ATM"
-
-Make sure you have balance to withdraw. The ATM gives physical coin items, so you need inventory space.
-
-#### "Shop shows wrong stock"
-
-Stock is tracked per-listing. Each listing has 3 item slots that are independent. Make sure you're looking at the correct listing row.
+- **"My custom coin art isn't showing"** — enable the generated **NotchCurrencyCustom** resource pack
+  in Options → Resource Packs, then reload/restart.
+- **"A player's NPC won't let me edit it"** — only the owner or an op can edit an NPC. Ops can always
+  override.
+- **"An offer/auction paid nothing"** — coins and items owed to an offline player are held and
+  delivered on their next login; check the mailbox / relog.

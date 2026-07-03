@@ -1,30 +1,45 @@
-<html><head></head><body><h1>Notch Currency Mod - Complete Wiki</h1>
-<p><strong>Version:</strong> 0.2.2<br>
-<strong>Minecraft Version:</strong> 1.20.1<br>
-<strong>Mod Loader:</strong> Fabric<br>
-<strong>Dependencies:</strong> Fabric API, EasyNPC (optional, for shopkeeper NPCs)</p>
-<hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki">Overview</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/1.-Getting-Started">Getting Started</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/2.-Currency-System">Currency System</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/3.-Shops">Shops</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/4.-Auction-House">Auction House</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/5.-Player%E2%80%90to%E2%80%90Player-Trading">Player-to-Player Trading</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/6.-World-Events">World Events</a></li>
-<li><a href="https://github.com/FugginBeenus/notches-currency-fabric/wiki/Admin">Admin</a></li>
+# Notch Currency Mod — Wiki
 
-</ol>
-<hr>
-<h2>Overview</h2>
-<p>Notch Currency is a comprehensive economy mod for Minecraft that adds:</p>
-<ul>
-<li><strong>Physical Currency</strong> - Notch Coins that can be held, stored, and traded</li>
-<li><strong>Virtual Balance</strong> - Digital currency stored per-player, accessible via ATMs</li>
-<li><strong>Player Shops</strong> - NPC-based storefronts where players can sell items</li>
-<li><strong>Auction House</strong> - Server-wide marketplace for buying/selling items</li>
-<li><strong>Player Trading</strong> - Secure face-to-face trading between players</li>
-<li><strong>World Events</strong> - Balloon crates and Golden Caches that spawn valuable loot</li>
-</ul>
-<hr>
+**Version:** 0.3.5
+**Minecraft:** 1.20.1
+**Mod Loader:** Fabric
+**Dependencies:** Fabric API (required), GeckoLib (required), ModMenu + Cloth Config (optional, config GUI), Waystones (optional, teleport fee)
+
+---
+
+## Overview
+
+Notch Currency is a comprehensive, server-side economy mod. It began as a simple currency + ATM
+system and has grown into a full economy suite designed to keep a server's economy balanced through
+deliberate money **sinks** and **faucets**.
+
+- **Currency & Banking** — a secure virtual balance, ATM/Bank blocks, a HUD, and transaction receipts.
+- **Player Shops** — code-drawn, paginated shops with coin / barter / combined pricing.
+- **Auction House** — buy-now and timed auctions with scaling fees.
+- **Deep NPC System** — one blank-slate NPC item, fully customizable (appearance, behavior, poses,
+  branching dialogue, stats), with economy **roles**.
+- **Sinks & Faucets** — enchanter, raffle, gambling, crates, bounties, loans, cosmetics, plus wealth
+  tax, shop rent, and auction/teleport fees.
+- **World Events** — balloon crates and golden caches.
+- **Admin tooling** — an audit ledger, `/eco` commands, a `/baltop` leaderboard, and a full config GUI.
+
+---
+
+## Table of Contents
+
+1. [Getting Started](1.-Getting-Started)
+2. [Currency System](2.-Currency-System)
+3. [Shops](3.-Shops)
+4. [Auction House](4.-Auction-House)
+5. [Player-to-Player Trading](5.-Player%E2%80%90to%E2%80%90Player-Trading)
+6. [World Events](6.-World-Events)
+7. [NPCs](7.-NPCs)
+8. [Economy Roles](8.-Economy-Roles)
+9. [Money Sinks & Faucets](9.-Money-Sinks-and-Faucets)
+10. [Configuration](10.-Configuration)
+11. [Admin](Admin)
+
+---
+
+*This mod is heavily inspired by the Origin Realms economy system, and the NPC system is inspired by
+EasyNPC. The base concepts are not original, but all the code and assets are made by the author.*
