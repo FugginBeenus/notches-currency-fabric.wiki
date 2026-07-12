@@ -42,4 +42,4 @@ deliberate money **sinks** and **faucets**.
 ---
 
 *This mod is heavily inspired by the Origin Realms economy system, and the NPC system is inspired by
-EasyNPC. The base concepts are not original, but all the code and assets are made by the author.*
+EasyNPC. All the code and assets are made by the author.*
