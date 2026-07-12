@@ -1,9 +1,9 @@
 # Notch Currency Mod — Wiki
 
-**Version:** 0.3.5
+**Version:** 0.4.0
 **Minecraft:** 1.20.1
 **Mod Loader:** Fabric
-**Dependencies:** Fabric API (required), GeckoLib (required), ModMenu + Cloth Config (optional, config GUI), Waystones (optional, teleport fee)
+**Dependencies:** Fabric API (required), GeckoLib (required), ModMenu (optional, config GUI), Waystones (optional, teleport fee)
 
 ---
 
@@ -14,6 +14,8 @@ system and has grown into a full economy suite designed to keep a server's econo
 deliberate money **sinks** and **faucets**.
 
 - **Currency & Banking** — a secure virtual balance, ATM/Bank blocks, a HUD, and transaction receipts.
+- **Currency Creator** — rebrand the coin with a custom name + art that applies everywhere and is
+  pushed to every player on a server.
 - **Player Shops** — code-drawn, paginated shops with coin / barter / combined pricing.
 - **Auction House** — buy-now and timed auctions with scaling fees.
 - **Deep NPC System** — one blank-slate NPC item, fully customizable (appearance, behavior, poses,
@@ -27,17 +29,18 @@ deliberate money **sinks** and **faucets**.
 
 ## Table of Contents
 
-1. [Getting Started](1.-Getting-Started)
-2. [Currency System](2.-Currency-System)
-3. [Shops](3.-Shops)
-4. [Auction House](4.-Auction-House)
-5. [Player-to-Player Trading](5.-Player%E2%80%90to%E2%80%90Player-Trading)
-6. [World Events](6.-World-Events)
-7. [NPCs](7.-NPCs)
-8. [Economy Roles](8.-Economy-Roles)
-9. [Money Sinks & Faucets](9.-Money-Sinks-and-Faucets)
-10. [Configuration](10.-Configuration)
-11. [Admin](Admin)
+1. [Getting Started](01.-Getting-Started)
+2. [Currency System](02.-Currency-System)
+3. [Currency Creator](03.-Currency-Creator)
+4. [Shops](04.-Shops)
+5. [Auction House](05.-Auction-House)
+6. [Player-to-Player Trading](06.-Player%E2%80%90to%E2%80%90Player-Trading)
+7. [World Events](07.-World-Events)
+8. [NPCs](08.-NPCs)
+9. [Economy Roles](09.-Economy-Roles)
+10. [Money Sinks & Faucets](10.-Money-Sinks-and-Faucets)
+11. [Configuration](11.-Configuration)
+12. [Admin](Admin)
 
 ---
 
