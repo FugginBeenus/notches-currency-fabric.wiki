@@ -1,7 +1,7 @@
 # Notch Currency Mod — Wiki
 
-**Version:** 0.4.0
-**Minecraft:** 1.20.1
+**Version:** 0.10.1
+**Minecraft:** 1.20.1, 1.21.1, 1.21.11, 26.1.2, 26.2
 **Mod Loader:** Fabric
 **Dependencies:** Fabric API (required), GeckoLib (required), ModMenu (optional, config GUI), Waystones (optional, teleport fee)
 
@@ -18,11 +18,13 @@ deliberate money **sinks** and **faucets**.
   pushed to every player on a server.
 - **Player Shops** — code-drawn, paginated shops with coin / barter / combined pricing.
 - **Auction House** — buy-now and timed auctions with scaling fees.
+- **Mail** — a mailbox block, and mail that arrives as a parcel item you can carry, keep or give away.
 - **Deep NPC System** — one blank-slate NPC item, fully customizable (appearance, behavior, poses,
-  branching dialogue, stats), with economy **roles**.
+  schedules, branching dialogue, stats), with economy **roles**. Bring your own Blockbench model and
+  share it with a server.
 - **Sinks & Faucets** — enchanter, raffle, gambling, crates, bounties, loans, cosmetics, plus wealth
   tax, shop rent, and auction/teleport fees.
-- **World Events** — balloon crates and golden caches.
+- **World Events** — balloon crates, golden caches buried under oak trees, and heart crystals.
 - **Admin tooling** — an audit ledger, `/eco` commands, a `/baltop` leaderboard, and a full config GUI.
 
 ---
@@ -40,7 +42,8 @@ deliberate money **sinks** and **faucets**.
 9. [Economy Roles](09.-Economy-Roles)
 10. [Money Sinks & Faucets](10.-Money-Sinks-and-Faucets)
 11. [Configuration](11.-Configuration)
-12. [Admin](Admin)
+12. [Mail](12.-Mail)
+13. [Admin](Admin)
 
 ---
 
