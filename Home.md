@@ -1,6 +1,6 @@
 # Notch Currency Mod — Wiki
 
-**Version:** 0.10.1
+**Version:** 0.12.0
 **Minecraft:** 1.20.1, 1.21.1, 1.21.11, 26.1.2, 26.2
 **Mod Loader:** Fabric
 **Dependencies:** Fabric API (required), GeckoLib (required), ModMenu (optional, config GUI), Waystones (optional, teleport fee)
@@ -22,6 +22,10 @@ deliberate money **sinks** and **faucets**.
 - **Deep NPC System** — one blank-slate NPC item, fully customizable (appearance, behavior, poses,
   schedules, branching dialogue, stats), with economy **roles**. Bring your own Blockbench model and
   share it with a server.
+- **Quests** — jobs an NPC hands out: kill, collect, talk to, go to, or deliver. Rewards, chains,
+  and shared progress for faction mates.
+- **Animations** — build a loop of poses on a timeline in game and give it to any NPC. Keyframes,
+  easing, a dope sheet, and a live mannequin. No modelling software needed.
 - **Sinks & Faucets** — enchanter, raffle, gambling, crates, bounties, loans, cosmetics, plus wealth
   tax, shop rent, and auction/teleport fees.
 - **World Events** — balloon crates, golden caches buried under oak trees, and heart crystals.
@@ -43,7 +47,9 @@ deliberate money **sinks** and **faucets**.
 10. [Money Sinks & Faucets](10.-Money-Sinks-and-Faucets)
 11. [Configuration](11.-Configuration)
 12. [Mail](12.-Mail)
-13. [Admin](Admin)
+13. [Quests](13.-Quests)
+14. [Animations](14.-Animations)
+15. [Admin](Admin)
 
 ---
 
