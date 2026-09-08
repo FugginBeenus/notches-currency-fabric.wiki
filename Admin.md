@@ -55,7 +55,7 @@ on their own NPCs.
 ### Configuration
 
 Config file: `config/notchcurrency.json`. With **ModMenu + Cloth Config** installed, use the in-game
-GUI (**ModMenu → Notch Currency**) — see [Configuration](11.-Configuration) for the full list of
+GUI (**ModMenu → Notch Currency**) - see [Configuration](11.-Configuration) for the full list of
 categories, config keys, and datapack paths.
 
 **Balloon crates**
@@ -98,7 +98,7 @@ categories, config keys, and datapack paths.
 ### Audit Log & Webhook
 
 Every balance change is written to a per-day audit file under `<world>/notchcurrency/ledger/`. An
-optional **Discord webhook** mirrors admin-relevant and large transactions — enable it and paste a
+optional **Discord webhook** mirrors admin-relevant and large transactions - enable it and paste a
 webhook URL in the config.
 
 ### Recipes
@@ -117,9 +117,9 @@ Other blocks and items are available in the **Notch Currency** creative tab.
 
 ### Troubleshooting
 
-- **"My custom coin art isn't showing"** — enable the generated **NotchCurrencyCustom** resource pack
+- **"My custom coin art isn't showing"** - enable the generated **NotchCurrencyCustom** resource pack
   in Options → Resource Packs, then reload/restart.
-- **"A player's NPC won't let me edit it"** — only the owner or an op can edit an NPC. Ops can always
+- **"A player's NPC won't let me edit it"** - only the owner or an op can edit an NPC. Ops can always
   override.
-- **"An offer/auction paid nothing"** — coins and items owed to an offline player are held and
+- **"An offer/auction paid nothing"** - coins and items owed to an offline player are held and
   delivered on their next login; check the mailbox / relog.
