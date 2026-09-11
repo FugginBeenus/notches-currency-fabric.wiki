@@ -54,8 +54,8 @@ on their own NPCs.
 
 ### Configuration
 
-Config file: `config/notchcurrency.json`. With **ModMenu + Cloth Config** installed, use the in-game
-GUI (**ModMenu → Notch Currency**) - see [Configuration](11.-Configuration) for the full list of
+Config file: `config/notchcurrency.json`. With **ModMenu** installed, use the in-game GUI
+(**ModMenu → Notch Currency**) - see [Configuration](11.-Configuration) for the full list of
 categories, config keys, and datapack paths.
 
 **Balloon crates**
