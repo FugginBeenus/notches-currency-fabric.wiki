@@ -9,7 +9,9 @@ rights without making anyone an op. See [Permissions](#permissions) below.
 | --- | --- |
 | `/eco give <player> <amount>` | Give a player coins (faucet) |
 | `/eco take <player> <amount>` | Remove coins from a player (sink) |
-| `/eco set <player> <amount>` | Set a player's balance |
+| `/eco set <player> <amount>` | Set a player's balance. Works for offline players who joined before |
+| `/eco reset` | Shows what a reset does. Changes nothing |
+| `/eco reset confirm` | Sets every player's balance to 0, offline players too. Faction banks, the treasury and loans do not change |
 | `/eco stats` | Supply, account count, created/destroyed totals, inflation warning |
 | `/eco treasury` | Show how much the treasury holds |
 | `/eco treasury pay <player> <amount>` | Pay a player out of the treasury |
@@ -177,7 +179,8 @@ members. Ops are locked in too, but these commands can move anyone, themselves i
 **Faction banks.** Turn on **Faction banks** in the config to give every faction its own bank.
 
 - Join fees go into the bank, instead of disappearing or going to the Treasury.
-- Members see the balance and deposit at the faction's recruiter NPC: open it and press **Bank**.
+- Members see the balance and deposit at the faction's recruiter NPC: open it and press **Bank**. A
+  Banker NPC has the same page on its **Faction** tab.
 - The founder and admins can withdraw there too.
 - Bank money stays out of `/baltop`, wealth tax and savings interest.
 - When a faction is disbanded, its bank pays out to the founder.
@@ -191,6 +194,24 @@ members. Ops are locked in too, but these commands can move anyone, themselves i
 | `/faction bank pay <player> <amount>` | founder, admins | Pay a player from the bank |
 | `/faction admin bank <faction>` | admins | Show any faction's balance |
 | `/faction admin bank <faction> add\|take <amount>` | admins | Add to or take from a bank (no wallet involved) |
+
+**Faction bank NPCs.** An NPC with a faction can pay and take coins through that faction's bank,
+instead of the Treasury. Turn on **Faction bank** next to **Faction...** on the NPC editor's Role tab.
+The switch is off by default, and only admins and the faction's founder can change it. For an NPC
+set to a House, it uses the House bank.
+
+- **Admin shops**: what buyers pay goes into the bank, and what the shop pays for items comes out of
+  it.
+- **Dialogue**: **Pay coins** comes out of the bank and **Charge coins** goes into it.
+- **Banker loans**: the Banker lends from the bank, only to members, and repayments with interest go
+  back into it. A player has one loan at a time, so they pay off one lender before borrowing from
+  another. The founder sets the Banker's [loan terms](10.-Money-Sinks-and-Faucets#loans-detail) and
+  answers its [loan requests](10.-Money-Sinks-and-Faucets#loan-requests).
+- When the bank is too low, the NPC says so and nothing is paid.
+- When you give the NPC a new faction, the switch stays on and the NPC uses the new faction's bank.
+  A Banker's waiting loan applications move with it. Turning the switch on moves them to the bank too.
+- The switch turns off when the faction or the House ends, or when the NPC goes to a new owner who
+  could not turn it on (a placed pack, a Transfer, or a loaded preset).
 
 **Faction Board.** A notice board for one faction's jobs. Craft one by putting any banner on top of a
 Bounty Board. Its cloth takes the faction's color.
@@ -297,6 +318,9 @@ have. See [Shops](04.-Shops#admin-shops) for what an admin shop does.
 | `/cache spawn <radius>` / `spawn_at <x y z>` | Spawn a golden cache |
 | `/cache announce <true\|false>` | Toggle cache announcements |
 
+Mob coin drops are set in `config/notchcurrency/coin_drops.json`. Run `/reload` after you change
+it. See [World Events](07.-World-Events#mob-coin-drops).
+
 ### Feature Admin
 
 - **Raffle:** `/raffle draw`, `/raffle reset`, `/raffle setprize` (op).
@@ -317,6 +341,14 @@ a non-admin loads is cleaned the same way.
 
 The tag reader is the official MiniMessage library. It sits inside the mod under its own package
 name, so it cannot clash with other mods that carry Adventure or MiniMessage.
+
+### Balance HUD
+
+Players move or hide their own balance HUD (see
+[Currency System](02.-Currency-System#the-balance-hud)). To turn it off for every player, set
+`"hud": { "balanceAllowed": false }` in the server's `config/notchcurrency.json` and restart. In the
+GUI it is **World and HUD → HUD → Balance HUD on this server**. The server sends its setting to
+players when they join. `/balance` still works.
 
 ### Configuration
 
